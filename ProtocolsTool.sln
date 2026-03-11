@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProtocolsTool", "ProtocolsTool.csproj", "{978F3252-ADFE-4783-9EBD-92F09570C49A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{978F3252-ADFE-4783-9EBD-92F09570C49A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{978F3252-ADFE-4783-9EBD-92F09570C49A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{978F3252-ADFE-4783-9EBD-92F09570C49A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{978F3252-ADFE-4783-9EBD-92F09570C49A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A72AAA32-CE93-42A8-A0A4-C9D4F315F1E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A72AAA32-CE93-42A8-A0A4-C9D4F315F1E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A72AAA32-CE93-42A8-A0A4-C9D4F315F1E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A72AAA32-CE93-42A8-A0A4-C9D4F315F1E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6959C683-C5EF-4406-A1AD-D2241BB8BAB4}
+	EndGlobalSection
+EndGlobal
